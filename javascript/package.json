@@ -1,0 +1,19 @@
+{
+  "name": "oblyx-examples",
+  "private": true,
+  "type": "module",
+  "description": "Oblyx API examples in JavaScript",
+  "scripts": {
+    "chat": "node chat.mjs",
+    "stream": "node stream.mjs",
+    "image": "node image.mjs",
+    "tools": "node tools.mjs",
+    "sealed": "node sealed.mjs",
+    "fetch": "node fetch.mjs"
+  },
+  "dependencies": {
+    "openai": "^7.0.0",
+    "tinfoil": "^1.4.0"
+  },
+  "engines": { "node": ">=18" }
+}
